@@ -206,6 +206,14 @@
       "category": "research",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "311cbf44-f0ac-4e9e-91cb-50abc5a396ec",
+      "name": "中国知网",
+      "url": "http://www.cnki.net/",
+      "category": "research",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
