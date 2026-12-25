@@ -44,7 +44,7 @@
       "name": "PubMed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/",
       "category": "research",
-      "pinned": false,
+      "pinned": true,
       "note": ""
     },
     {
