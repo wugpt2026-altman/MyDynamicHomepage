@@ -102,6 +102,14 @@
       "category": "ai",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "27407a47-2cdd-4068-94e1-6a7fff1ea01a",
+      "name": "Claude",
+      "url": "https://claude.ai/",
+      "category": "ai",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
