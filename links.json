@@ -398,6 +398,14 @@
       "category": "knowledge",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "f8febc87-696f-4839-bfa3-325639097611",
+      "name": "NEJM",
+      "url": "https://www.nejm.org/",
+      "category": "ai",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
