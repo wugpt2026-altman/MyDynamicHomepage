@@ -126,6 +126,14 @@
       "category": "ai",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "c02c3022-0fa9-481e-a861-e38be6e33d6f",
+      "name": "Twitter",
+      "url": "https://twitter.com/login",
+      "category": "other",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
