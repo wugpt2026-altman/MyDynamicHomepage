@@ -134,6 +134,14 @@
       "category": "other",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "ccef5805-3409-4599-aa36-356c724ef8de",
+      "name": "Youtube",
+      "url": "https://www.youtube.com/",
+      "category": "other",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
