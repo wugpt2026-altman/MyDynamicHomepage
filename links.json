@@ -142,6 +142,14 @@
       "category": "other",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "aeb842b0-f500-4164-840d-2db32fd91de7",
+      "name": "Reddit",
+      "url": "https://www.reddit.com/",
+      "category": "other",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
