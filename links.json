@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "ai",
+      "name": "AI 工具"
+    },
+    {
+      "id": "research",
+      "name": "医学科研"
+    },
+    {
+      "id": "tech",
+      "name": "技术开发"
+    },
+    {
+      "id": "knowledge",
+      "name": "知识管理"
+    },
+    {
+      "id": "other",
+      "name": "其他"
+    }
+  ],
+  "links": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "category": "ai",
+      "pinned": true,
+      "note": ""
+    },
+    {
+      "id": "ai-studio",
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "category": "ai",
+      "pinned": false,
+      "note": ""
+    },
+    {
+      "id": "pubmed",
+      "name": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "category": "research",
+      "pinned": true,
+      "note": ""
+    },
+    {
+      "id": "scholar",
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/",
+      "category": "research",
+      "pinned": false,
+      "note": ""
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "category": "tech",
+      "pinned": false,
+      "note": ""
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "category": "tech",
+      "pinned": false,
+      "note": ""
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "url": "https://dash.cloudflare.com/",
+      "category": "tech",
+      "pinned": false,
+      "note": ""
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "url": "https://www.notion.so/",
+      "category": "knowledge",
+      "pinned": false,
+      "note": ""
+    }
+  ]
+}

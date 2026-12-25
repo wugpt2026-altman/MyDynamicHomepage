@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>我的导航 · MyDynamicHomepage</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brandmark">M</span><span>My<span class="accent">Homepage</span></span></a><div class="actions"><button id="theme" class="quiet" aria-label="切换主题">◐</button><button id="refresh" class="quiet">刷新</button><button id="unlock" class="primary">编辑模式</button><button id="lock" hidden>退出编辑</button></div></header>
+<main class="layout">
+<aside class="sidebar"><h2>分类</h2><nav id="categories" aria-label="网址分类"></nav><button id="manage" class="quiet full" hidden>管理分类</button><div class="sidebar-bottom"><button id="export" class="quiet full" disabled>导出 JSON</button><button id="import" class="quiet full" hidden>导入 JSON</button><input type="file" id="file" accept=".json,application/json" hidden><a href="https://github.com/wugpt2026-altman/MyDynamicHomepage" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a></div></aside>
+<section class="content"><div class="welcome"><p class="date" id="date"></p><h1>我的工作台</h1><p class="muted">常用网站、科研工具与个人项目</p></div>
+<div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索名称、网址、备注…" aria-label="搜索网址"></label><button id="add" class="primary" hidden>＋ 添加网址</button></div>
+<div class="statusbar"><span id="status" role="status" aria-live="polite">正在读取网址…</span><span id="count"></span></div>
+<div id="bookmarks" aria-live="polite"></div></section>
+</main>
+<dialog id="auth"><form id="authForm"><div class="dialoghead"><h2>开启编辑模式</h2><button type="button" class="close" data-close="auth" aria-label="关闭">×</button></div><p>请输入只授权本仓库的 Fine-grained Token（Contents: Read and write）。</p><label>GitHub Token<input id="token" type="password" autocomplete="off" required placeholder="github_pat_…"></label><p class="muted small">凭证仅保留在本页内存，刷新或退出编辑即清除。不要将 Token 发给任何人。此公开仓库的网址及历史版本任何人均可查看。</p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">创建受限 Token ↗</a><p id="authError" class="error" role="alert"></p><div class="dialogactions"><button type="button" data-close="auth">取消</button><button class="primary" type="submit">连接 GitHub</button></div></form></dialog>
+<dialog id="editor"><form id="editForm"><div class="dialoghead"><h2 id="editorTitle">添加网址</h2><button type="button" data-close="editor" class="close" aria-label="关闭">×</button></div><label>网站名称<input id="linkName" maxlength="120" required></label><label>网址<input id="linkUrl" required placeholder="https://example.com" maxlength="2048"></label><label>分类<select id="linkCategory" required></select></label><label>备注<textarea id="linkNote" maxlength="500" rows="3" placeholder="可选"></textarea></label><label class="check"><input id="linkPinned" type="checkbox"> 置顶常用网址</label><p id="editError" class="error" role="alert"></p><div class="dialogactions"><button id="deleteLink" type="button" class="danger" hidden>删除</button><button type="button" data-close="editor">取消</button><button type="submit" class="primary">保存到 GitHub</button></div></form></dialog>
+<dialog id="categoryDialog"><div class="dialoghead"><h2>管理分类</h2><button type="button" class="close" data-close="categoryDialog" aria-label="关闭">×</button></div><p class="muted small">拖动不便时，可通过上下箭头排序。非空分类需先移动网址。</p><div id="categoryList"></div><form id="categoryForm" class="inline"><input id="categoryName" maxlength="60" required placeholder="新分类名称" aria-label="新分类名称"><button class="primary" type="submit">添加</button></form><p id="categoryError" class="error" role="alert"></p><div class="dialogactions"><button type="button" data-close="categoryDialog">完成</button></div></dialog>
+<footer>MyDynamicHomepage · GitHub JSON 存储</footer>
+</body></html>
