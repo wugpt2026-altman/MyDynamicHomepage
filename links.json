@@ -110,6 +110,14 @@
       "category": "ai",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "4f0af263-1854-417c-b9ac-ba8e7e551b1b",
+      "name": "Deepseek",
+      "url": "https://www.deepseek.com/",
+      "category": "ai",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
