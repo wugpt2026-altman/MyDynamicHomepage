@@ -190,6 +190,14 @@
       "category": "other",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "ccb1d5b8-d1f9-4f0a-b82c-e88e4245ec0e",
+      "name": "Yandex",
+      "url": "https://yandex.com/",
+      "category": "other",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
