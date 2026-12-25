@@ -24,12 +24,12 @@
   ],
   "links": [
     {
-      "id": "chatgpt",
-      "name": "ChatGPT",
-      "url": "https://chatgpt.com/",
-      "category": "ai",
+      "id": "8a5798ef-5c18-4a90-b4d0-6143717d7583",
+      "name": "谷歌搜索",
+      "url": "https://www.google.com/",
+      "category": "other",
       "pinned": true,
-      "note": ""
+      "note": "常用搜索"
     },
     {
       "id": "ai-studio",
@@ -88,12 +88,12 @@
       "note": ""
     },
     {
-      "id": "8a5798ef-5c18-4a90-b4d0-6143717d7583",
-      "name": "谷歌搜索",
-      "url": "https://www.google.com/",
-      "category": "other",
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "category": "ai",
       "pinned": true,
-      "note": "常用搜索"
+      "note": ""
     },
     {
       "id": "ed67ef70-6bb6-472f-b795-44948cba2960",
