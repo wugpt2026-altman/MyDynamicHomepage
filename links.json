@@ -94,6 +94,14 @@
       "category": "other",
       "pinned": true,
       "note": "常用搜索"
+    },
+    {
+      "id": "8a11838c-a684-4fe5-a0d6-667fcc3ef227",
+      "name": "aistudio",
+      "url": "https://aistudio.google.com/prompts/new_chat",
+      "category": "ai",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
