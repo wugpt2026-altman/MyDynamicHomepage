@@ -190,6 +190,14 @@
       "category": "ai",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "1e751063-88ed-41d6-af16-004a9cdc0d9c",
+      "name": "Sogou",
+      "url": "https://www.sogou.com/",
+      "category": "other",
+      "pinned": false,
+      "note": ""
     }
   ]
 }
