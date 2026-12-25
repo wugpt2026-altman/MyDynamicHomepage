@@ -118,6 +118,14 @@
       "category": "ai",
       "pinned": false,
       "note": ""
+    },
+    {
+      "id": "916881ea-3abb-42fe-a507-a16dbca299ec",
+      "name": "Ollama",
+      "url": "https://ollama.com/",
+      "category": "ai",
+      "pinned": false,
+      "note": "AI本地部署"
     }
   ]
 }
